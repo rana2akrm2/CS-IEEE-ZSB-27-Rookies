@@ -1,0 +1,11 @@
+#include <iostream>
+#include <string>
+using namespace std;
+int main() {
+    int a, b;
+    cin >> a >> b;
+    string first(b, '0' + a);
+    string second(a, '0' + b);
+    cout << min(first, second) << endl;
+    return 0;
+}
